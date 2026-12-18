@@ -9,7 +9,7 @@ Read [the brief](docs/product.md) and [architecture notes](docs/architecture.md)
 - Test observable behaviour, including failure and recovery. Report what you verified.
 - Never hardcode a user's paths, monitor names or credentials. Use synthetic examples in docs and tests.
 - Don't modify the live desktop, install system services, publish issues or push without explicit permission.
-- Use Conventional Commits. Follow [CONTRIBUTING.md](CONTRIBUTING.md) for checks.
+- Use `conventional-commits` when drafting or reviewing commit messages. Choose a lowercase type accepted by `.githooks/commit-msg` and follow [CONTRIBUTING.md](CONTRIBUTING.md) for checks.
 
 ## Agent skills
 

@@ -4,6 +4,8 @@ Open OpenCode in this checkout. Project skills live in `.opencode/skills/`. Ment
 
 ## Imported skills
 
+Use `@conventional-commits` to draft a message from staged changes or review a commit. The [skill](../.opencode/skills/conventional-commits/SKILL.md) includes the [Conventional Commits 1.0.0 specification and examples](https://www.conventionalcommits.org/en/v1.0.0/) by the Conventional Commits contributors, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
 | Source and pinned revision | Skills |
 | --- | --- |
 | [Matt Pocock](https://github.com/mattpocock/skills/tree/61703f8f71d668e40369940cc95e0d758d02e67b/skills) | `grilling`, `grill-with-docs`, `domain-modeling`, `research`, `prototype`, `to-spec`, `to-tickets`, `implement`, `implement-spec`, `tdd`, `diagnosing-bugs`, `code-review`, `codebase-design`, `improve-codebase-architecture`, `wayfinder`, `writing-for-agents` |
